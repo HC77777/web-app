@@ -1,0 +1,132 @@
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        transform: translateX(-100%);
+    }
+    to {
+        transform: translateX(0);
+    }
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+.fade-in {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.slide-in {
+    animation: slideIn 0.5s ease-out;
+}
+
+.pulse-animation {
+    animation: pulse 2s infinite;
+}
+
+@scroll-timeline card-scroll {
+    source: selector(.stat-card);
+    orientation: block;
+}
+
+.scroll-animated {
+    animation: fadeIn linear;
+    animation-timeline: card-scroll;
+}
+
+@view-transition {
+    navigation: auto;
+}
+
+.card-transition {
+    view-transition-name: card-transform;
+}
+
+.smooth-scroll {
+    scroll-behavior: smooth;
+    scroll-snap-type: y mandatory;
+}
+
+.snap-section {
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+
+.blur-background {
+    backdrop-filter: blur(8px) saturate(180%);
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.color-mix-bg {
+    background-color: color-mix(in srgb, blue 50%, white);
+}
+
+.has-button:has(button:hover) {
+    background-color: #f0f0f0;
+}
+
+.nested-styles {
+    color: #333;
+    
+    &:hover {
+        color: #667eea;
+    }
+    
+    & .nested-child {
+        font-weight: bold;
+    }
+}
+
+.layered-background {
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)),
+        url('background.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
+@media (min-width: 768px) {
+    .responsive-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+}
+
+.transition-all {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transform-3d {
+    transform: perspective(1000px) rotateY(10deg);
+}
+
+.filter-effects {
+    filter: brightness(1.1) contrast(1.05);
+}
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Dashboard - Test Web App</title>
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="src/css/animations.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="container">
+            <h1>Dashboard</h1>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#analytics">Analytics</a>
+                <a href="#settings">Settings</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <h2>Welcome to Your Dashboard</h2>
+            <p>Monitor your application performance in real-time</p>
+        </section>
+
+        <dialog id="notification-dialog" class="modern-dialog">
+            <h3>New Notification</h3>
+            <p>You have unread messages</p>
+            <button onclick="document.getElementById('notification-dialog').close()">Close</button>
+        </dialog>
+
+        <details class="faq-item">
+            <summary>How does this work?</summary>
+            <p>This dashboard provides real-time analytics and monitoring capabilities.</p>
+        </details>
+
+        <marquee behavior="scroll" direction="left">Breaking News: System Update Available</marquee>
+
+        <div class="stats-grid">
+            <div class="stat-card" popover>
+                <h3>Active Users</h3>
+                <p class="stat-number">1,234</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Revenue</h3>
+                <p class="stat-number">$45,678</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Conversion Rate</h3>
+                <p class="stat-number">3.2%</p>
+            </div>
+        </div>
+
+        <form class="data-form">
+            <label for="birthdate">Birth Date:</label>
+            <input type="date" id="birthdate" name="birthdate">
+
+            <label for="favorite-color">Favorite Color:</label>
+            <input type="color" id="favorite-color" name="color">
+
+            <label for="appointment">Appointment Time:</label>
+            <input type="datetime-local" id="appointment" name="appointment">
+
+            <label for="search-query" enterkeyhint="search">Search:</label>
+            <input type="search" id="search-query" enterkeyhint="search">
+
+            <img src="hero-image.jpg" loading="lazy" alt="Hero">
+
+            <button type="submit" inert>Submit</button>
+        </form>
+
+        <center>
+            <font color="red" size="4">Important Notice</font>
+        </center>
+
+        <div class="image-gallery">
+            <img src="photo1.jpg" loading="lazy" alt="Photo 1">
+            <img src="photo2.jpg" loading="lazy" alt="Photo 2">
+            <img src="photo3.jpg" loading="lazy" alt="Photo 3">
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 Test Web App. All rights reserved.</p>
+    </footer>
+
+    <script src="src/js/main.js"></script>
+    <script src="src/js/analytics.js"></script>
+    <script src="src/ts/dashboard.js"></script>
+</body>
+</html>
+
